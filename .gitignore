@@ -1,0 +1,10 @@
+*/__pycache__/
+.claude/
+build/
+dist/
+.venv/
+.vscode/
+.DS_Store
+presets.json
+__pycache__/
+*.spec
